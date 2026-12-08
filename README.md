@@ -1,4 +1,4 @@
-## Abdullah: full-stack engineer
+## Raees: full-stack engineer
 
 I've spent eight years building web products end to end: React and Angular frontends, Node.js and Python services, SQL and MongoDB data models, background workers, and more recently AI agents and voice AI. I write mostly **TypeScript** and **Python**.
 
