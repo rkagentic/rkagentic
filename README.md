@@ -17,6 +17,14 @@ I've spent eight years building web products end to end: React and Angular front
 | [**phone-agent**](https://github.com/rkagentic/phone-agent) | Real-time voice agent for phone calls: Twilio media streams, streaming STT and TTS, tool calls that book appointments, barge-in, and per-turn latency tracking with a live dashboard | Node.js, Express, WebSockets, Angular, MongoDB, Deepgram, Claude API |
 | [**agent-runner**](https://github.com/rkagentic/agent-runner) | Durable AI agent runs on Celery: every step persisted, resume after a worker crash without repeating tool calls, human approval for write tools, and guarded read-only SQL | Python, FastAPI, Celery, Redis, PostgreSQL, SQLAlchemy, Claude API |
 
+### Open-source contributions
+
+| Project | Fix | Status |
+|---|---|---|
+| [agenda](https://github.com/agenda/agenda/pull/1826) | A queued job whose lock expired kept counting against `lockLimit`, so that job type stopped running on the worker | Open |
+| [pipecat](https://github.com/pipecat-ai/pipecat/pull/7291) | Resemble TTS added a letter-by-letter copy of every reply to the LLM context | Open |
+| [express-session](https://github.com/expressjs/session/pull/1164) | Cookie options set to `undefined` dropped the default `HttpOnly` and `Path` from new sessions | Open |
+
 ### Stack
 
 | | |
