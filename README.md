@@ -24,6 +24,9 @@ I've spent eight years building web products end to end: React and Angular front
 | [agenda](https://github.com/agenda/agenda/pull/1826) | A queued job whose lock expired kept counting against `lockLimit`, so that job type stopped running on the worker | Merged |
 | [pipecat](https://github.com/pipecat-ai/pipecat/pull/7291) | Resemble TTS added a letter-by-letter copy of every reply to the LLM context | Open |
 | [express-session](https://github.com/expressjs/session/pull/1164) | Cookie options set to `undefined` dropped the default `HttpOnly` and `Path` from new sessions | Open |
+| [angular-eslint](https://github.com/angular-eslint/angular-eslint/pull/3416) | The `eqeqeq` autofix broke multi-line template bindings, and HTML entities could hang the linter | Open |
+| [saq](https://github.com/tobymao/saq/pull/323) | A Redis `listen()` timeout restarted on every job update, so waits ran past their limit | Open |
+| [saq](https://github.com/tobymao/saq/pull/324) | `map()` and `apply()` waited one extra poll interval after every job had finished | Open |
 
 ### Stack
 
