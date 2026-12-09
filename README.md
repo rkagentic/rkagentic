@@ -21,7 +21,7 @@ I've spent eight years building web products end to end: React and Angular front
 
 | Project | Fix | Status |
 |---|---|---|
-| [agenda](https://github.com/agenda/agenda/pull/1826) | A queued job whose lock expired kept counting against `lockLimit`, so that job type stopped running on the worker | Open |
+| [agenda](https://github.com/agenda/agenda/pull/1826) | A queued job whose lock expired kept counting against `lockLimit`, so that job type stopped running on the worker | Merged |
 | [pipecat](https://github.com/pipecat-ai/pipecat/pull/7291) | Resemble TTS added a letter-by-letter copy of every reply to the LLM context | Open |
 | [express-session](https://github.com/expressjs/session/pull/1164) | Cookie options set to `undefined` dropped the default `HttpOnly` and `Path` from new sessions | Open |
 
